@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-obsidian: #060607;
+  --color-surface: #0D0D10;
+  --color-surface-elevated: #141418;
+  --color-champagne: #E6CCA0;
+  --color-gold: #D4B27A;
+  --color-gold-muted: #9C7E4A;
+  --color-ivory: #F5F3EE;
+  --color-ash: #A19E97;
+  --color-ash-muted: #706D67;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #060607;
+    color: #F5F3EE;
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #060607;
+    color: #F5F3EE;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: 0.008em;
+  }
+
+  ::selection {
+    background-color: rgba(212, 178, 122, 0.28);
+    color: #F5F3EE;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    rgba(212, 178, 122, 0) 0%,
+    rgba(212, 178, 122, 0.55) 50%,
+    rgba(212, 178, 122, 0) 100%
+  );
+}
+
+.gold-text-shimmer {
+  background: linear-gradient(120deg, #C7A262 0%, #F1DFB6 48%, #B89356 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-surface {
+  background: rgba(18, 18, 22, 0.62);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 178, 122, 0.14);
+}

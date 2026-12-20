@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "web-design-engineer": {
+      "commit": "bd5d426380cf7cded41104f271a819be55c6068b",
+      "computedHash": "1d3f366508b8684f44a647c80c7396c766f9ea896fba63ab64016def2d279de5",
+      "installMode": "copy",
+      "skillPath": "skills/web-design-engineer/SKILL.md",
+      "source": "ConardLi/garden-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

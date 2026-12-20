@@ -1,11 +1,41 @@
-<div align="center">
+# ATHARVA. — Personal Portfolio Website
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Personal brand portfolio for **Atharva Nare** (Creative Digital Enthusiast, AI Content Creator, and Website Developer behind **Atharva AI Studio**).
 
-  <h1>Built with AI Studio</h2>
+## Pages
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `/` — **Home**: Editorial hero with Atharva's portrait, selected live websites, Product Hunt highlight, and Atharva AI Studio showcase.
+- `/about` — **About Me**: Background, personal details verified from resume, interactive skills explorer, learning timeline, education, and future goals.
+- `/portfolio` — **Portfolio & Certificates**: Filterable projects gallery with live website screenshots and accessible modal previews, plus downloadable official certificate PDFs.
+- `/contact` — **Contact**: Direct email link, validated contact form with mailto handoff, and separate Personal vs. Atharva AI Studio social links.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- Next.js 15 (App Router)
+- React 19 & TypeScript
+- Tailwind CSS v4
+- Motion (`motion/react` — Framer Motion v12)
+- Lucide React
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build & Unit Tests
+
+```bash
+npx --yes tsx --test lib/validation.test.ts
+npm run lint
+npm run build
+npm run start
+```
+
+## Deploying to Vercel
+
+1. Push this repository to GitHub, GitLab, or Bitbucket.
+2. Import the repository in [Vercel](https://vercel.com/new).
+3. Keep the default Next.js framework preset (`npm run build`).
+4. Click **Deploy**. No environment variables or database setup are required.
